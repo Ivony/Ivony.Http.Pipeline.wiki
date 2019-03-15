@@ -16,7 +16,7 @@ And the entire request template and all its components can be represented by a s
 
 The parts that can be dynamically matched or replaced are replaced with the names wrapped in curly braces. it calls dynamic segment.
 
-The dynamic segment in the host template and path template can only match one segment by default. For example, the host header such as www.microsoft.com needs three segments to match:
+The dynamic segment in the host template and path template can only match one segment by default. For example, the host header such as `www.microsoft.com` needs three segments to match:
 
 `http://{seg1}.{seg2}.{seg3}/`
 
@@ -40,7 +40,7 @@ and route values:
 * action = delete
 * resource = user
 
-it's not match:
+it's not matches:
 
 * `http://my-site.com/delete/user`
 * `http://login.my-site.com/delete/user/self`
